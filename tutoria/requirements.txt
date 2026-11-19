@@ -1,0 +1,6 @@
+# Dépendances de TutorIA (Python 3.10 ou plus récent)
+# Après un premier déploiement réussi, vous pouvez figer les versions exactes
+# (commande : pip freeze) pour des installations reproductibles.
+streamlit>=1.40.0
+anthropic>=0.40.0
+python-dotenv>=1.0.0

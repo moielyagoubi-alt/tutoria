@@ -1,0 +1,27 @@
+# --- Secrets : ne JAMAIS les publier sur GitHub ---
+.env
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Les fichiers d'exemple, eux, sont publics (ils ne contiennent aucun secret)
+!.env.example
+!.streamlit/secrets.toml.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Éditeurs / système ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
